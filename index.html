@@ -1,0 +1,188 @@
+<<<<<<< HEAD
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Portifólio</title>
+</head>
+<body>  
+    <nav class="navegacao">
+          <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contato</a>
+            </li>
+          </ul>
+    </nav>
+
+    <main id="inicio" class="cabeçalho">
+        <img src="assets/Avatar.png" alt="Foto de Eduardo Oliveira" class="foto-perfil">
+        <h1>Eduardo Oliveira</h1>
+        <p class="sub-titulo">Desenvolvedor Fullstack</p>
+ </main>
+
+    <section id="sobre" class="sobre">
+    <h2 class="sobre-titulo">Sobre Mim</h2>
+    <div class="sobre-caixa">
+        <p class="sobre-texto">
+         Desenvolvedor em formação focado em desenvolvimento full-stack e criação de aplicações web.   
+        </p>
+    </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+         <div class="projetos-card">
+            <img src="assets/Captura de tela 2026-04-01 154810.png" alt="Projeto 1" class="projeto-imagem">
+            <div class="textos-projetos">
+            <h3 class="info-projeto">Game AI Guide</h3>
+            <p class="paragrafo-projeto">Aplicação web que usa a API do Gemini para responder perguntas sobre jogos selecionados pelo usuário.</p>
+            </div>
+         </div>
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+         <div class="grupo-form">
+            <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+        <div class="grupo-form">
+            <textarea class="campo-form" placeholder="Digite sua Mensagem" id="mensagem" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
+        </form>
+    </section>
+
+<script>
+function enviarWhats(event){
+event.preventDefault()
+
+const nome = document.getElementById('nome').value;
+  const mensagem = document.getElementById('mensagem').value;
+  const telefone = '5537999271526'
+
+  const texto = `Olá! Me chamo ${nome}, ${mensagem}`
+  const msgFormatada = encodeURIComponent(texto)
+
+  const url = `https://wa.me/${telefone}?text=${msgFormatada}`
+
+console.log(url)
+
+  window.open(url, '_blank')
+}
+
+
+  
+
+</script>
+
+</body>
+=======
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Portifólio</title>
+</head>
+<body>  
+    <nav class="navegacao">
+          <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contato</a>
+            </li>
+          </ul>
+    </nav>
+
+    <main id="inicio" class="cabeçalho">
+        <img src="assets/Avatar.png" alt="Foto de Eduardo Oliveira" class="foto-perfil">
+        <h1>Eduardo Oliveira</h1>
+        <p class="sub-titulo">Desenvolvedor Fullstack</p>
+ </main>
+
+    <section id="sobre" class="sobre">
+    <h2 class="sobre-titulo">Sobre Mim</h2>
+    <div class="sobre-caixa">
+        <p class="sobre-texto">
+         Desenvolvedor em formação focado em desenvolvimento full-stack e criação de aplicações web.   
+        </p>
+    </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+         <div class="projetos-card">
+            <img src="assets/Captura de tela 2026-04-01 154810.png" alt="Projeto 1" class="projeto-imagem">
+            <div class="textos-projetos">
+            <h3 class="info-projeto">Game AI Guide</h3>
+            <p class="paragrafo-projeto">Aplicação web que usa a API do Gemini para responder perguntas sobre jogos selecionados pelo usuário.</p>
+            </div>
+         </div>
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+         <div class="grupo-form">
+            <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+        <div class="grupo-form">
+            <textarea class="campo-form" placeholder="Digite sua Mensagem" id="mensagem" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
+        </form>
+    </section>
+
+<script>
+function enviarWhats(event){
+event.preventDefault()
+
+const nome = document.getElementById('nome').value;
+  const mensagem = document.getElementById('mensagem').value;
+  const telefone = '5537999271526'
+
+  const texto = `Olá! Me chamo ${nome}, ${mensagem}`
+  const msgFormatada = encodeURIComponent(texto)
+
+  const url = `https://wa.me/${telefone}?text=${msgFormatada}`
+
+console.log(url)
+
+  window.open(url, '_blank')
+}
+
+
+  
+
+</script>
+
+</body>
+>>>>>>> 44437469912d5490d523829897b7c03f93b8b8d3
+</html>
